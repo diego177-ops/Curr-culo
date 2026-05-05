@@ -9,11 +9,17 @@ O projeto foi desenvolvido como prática de estruturação de páginas web, util
 A página apresenta:
 
 Informações pessoais (nome, contato e endereço)
+
 Objetivo profissional
+
 Experiência (baseada em projetos acadêmicos)
+
 Formação educacional
+
 Habilidades técnicas e comportamentais
+
 Projetos desenvolvidos
+
 🛠️ Tecnologias Utilizadas
 HTML5
 📂 Estrutura do Projeto
